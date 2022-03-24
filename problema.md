@@ -1,0 +1,1 @@
+se necesitan más requerimientos de aplicaciones de conocimiento, por la falta de estudiantes con un verdadero interés en el saber.  
