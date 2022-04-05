@@ -6,7 +6,7 @@ Objetivos: Una nueva página.
     Diseñar
     Implementar
 	
-    Alcance:     Una nueva página.
+
 	
 Requerimientos:  Una nueva página.
     Funcionales:
