@@ -14,5 +14,7 @@ Objetivos del proyecto.
 -Utilizar y perfeccionar los sistemas de entrega y de pago.
 - Disfrutar de un espacio armonioso y agradable. 
 
+El proyecto tiene una restricción solo para los estudiantes no será para entornos ajenos a la institución.
+
 
  
