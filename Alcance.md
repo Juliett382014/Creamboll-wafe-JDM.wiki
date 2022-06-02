@@ -25,7 +25,11 @@ Nuestros Recursos:
 
 
 
-El sistema va a permitir que los usuarios se registren, permitir poner enlaces o referencias digitales a diferentes sitios web, va a permitir que los usuarios puedan preguntar y exponer dudas para que estas sean respondidas, va a permitir que sean bloqueados usuarios que hagan comentarios indebidos. 
+El sistema va a permitir:
+Que los usuarios se registren, 
+permitir poner enlaces o referencias digitales a diferentes sitios web, 
+va a permitir que los usuarios puedan preguntar y exponer dudas para que estas sean respondidas, 
+va a permitir que sean bloqueados usuarios que hagan comentarios indebidos. 
 
 
   
