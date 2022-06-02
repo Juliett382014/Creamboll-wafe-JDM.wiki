@@ -1,5 +1,15 @@
 Requisitos del sistema:
 
+
+
+
+
+
+
+
+
+## Requisitos no  funcionales
+
 -Que el sistema sea intuitivo.
 
 -Tener un diseño sencillo para el usuario.
@@ -13,5 +23,8 @@ Requisitos del sistema:
 -Usar los espacios efectivamente.
 
 -Comunicar con efectividad.
+# Requisitos Funcionales
 
-Gracias.
+
+
+
